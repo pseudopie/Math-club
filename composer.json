@@ -1,0 +1,14 @@
+{
+    "name": "math-mentor-hub/app",
+    "description": "Math Mentor Hub web application",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "phpmailer/phpmailer": "^6.9"
+    },
+    "autoload": {
+        "psr-4": {
+            "": ""
+        }
+    }
+}
